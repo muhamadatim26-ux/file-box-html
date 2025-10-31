@@ -1,6 +1,3 @@
-# file-box-html
-second day of learning html
-
 <!DOCTYPE html>
 <html>
   <head>
@@ -12,7 +9,7 @@ second day of learning html
         background: #f0f8ff;
         text-align: center;
       }
-
+<!--Container-->
       .container {
         display: flex;
         justify-content: space-around;
@@ -22,7 +19,7 @@ second day of learning html
         height: 200px;
         border-radius: 12px;
       }
-
+<!--Box-->
       .box {
         background: #00796b;
         color: white;
@@ -31,7 +28,7 @@ second day of learning html
         flex: 1;
         margin: 10px;
       }
-
+<!--- --->
     </style>
   </head>
   <body>
